@@ -1,16 +1,17 @@
-## Hi there 👋
 
-<!--
-**Xnerv15step/Xnerv15step** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## 🛠️ 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**前端**
+- Vue 3 / Vite
+- HTML / CSS / JavaScript
+- CSS Grid、Flexbox
+
+**後端 / 其他**
+- Node.js / Express
+- PHP / MySQL
+- Git / GitHub
+
+## 🎯 
+
+聽音樂、閱讀、數獨、踩地雷、魔術方塊、俄羅斯方塊
